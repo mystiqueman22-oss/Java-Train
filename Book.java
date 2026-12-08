@@ -1,8 +1,8 @@
 package Tra;
 
-class Book {
+public class Book {
     long PNR;
-    int berthNo;
+    Integer berthNo; 
     int age;
     int bookingSeq;
     String BookingStatus;
@@ -10,15 +10,11 @@ class Book {
     String BerthType;
     String Name;
     boolean travellingWithKid;
-    int coachNo;
-    Book() {
-        berthNo = -1;
+    Integer coachNo;
+
+    public Book() {
+        berthNo = null;
         coachNo = 1;
         BerthType = "Not Allocated";
-    }
-    int bookticket(int ticketbooked, Book s1) {
-        s1.BookingStatus = Train.getNextStatus(ticketbooked, s1.coachNo);
-        s1.currentStatus = s1.BookingStatus;
-        return ticketbooked;
     }
 }
